@@ -6,6 +6,8 @@
 
 [API](https://docs.python.org/3.0/library/turtle.html)
 
+[绘制分形树](https://github.com/PaytonPengWang/python-learning/blob/master/003_draw_pentagon_v4.0.py)
+
 # 备注
 ```
 默认向前是向右
