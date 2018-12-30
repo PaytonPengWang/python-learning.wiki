@@ -1,6 +1,10 @@
-[https://github.com/PaytonPengWang/python-learning/blob/master/003_draw_pentagon_v1.0.py](https://github.com/PaytonPengWang/python-learning/blob/master/003_draw_pentagon_v1.0.py)
+[五角星](https://github.com/PaytonPengWang/python-learning/blob/master/003_draw_pentagon_v1.0.py)
 
-[https://github.com/PaytonPengWang/python-learning/blob/master/003_draw_pentagon_v2.0.py](https://github.com/PaytonPengWang/python-learning/blob/master/003_draw_pentagon_v2.0.py)
+[循环五角星](https://github.com/PaytonPengWang/python-learning/blob/master/003_draw_pentagon_v2.0.py)
+
+[递归五角星](https://github.com/PaytonPengWang/python-learning/blob/master/003_draw_pentagon_v3.0.py)
+
+[API](https://docs.python.org/3.0/library/turtle.html)
 
 # 备注
 ```
@@ -24,3 +28,26 @@ turtle.right(degree)
 ```
 turtle.exitonclick()
 ```
+
+# 抬起画笔，之后移动画笔不绘制形状
+```
+trutle.penup()
+```
+
+# 落下画笔，之后移动画笔绘制形状
+```
+trutle.pendown()
+```
+
+# 设置画笔宽度
+```
+trutle.pensize()
+```
+
+# 设置笔的颜色
+```
+trutle.pencolor()
+whilte, black, grey, darkgreen, gold, violet, purple
+```
+
+
